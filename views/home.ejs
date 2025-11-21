@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Routing</title>
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f6fa;
+            padding: 40px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            background: #007bff;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        a:hover {
+            background: #0056b3;
+        }
+
+        h2 a {
+            background: none;
+            color: #007bff;
+            padding: 0;
+            border-radius: 0;
+        }
+
+        h2 a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h2>The total number of users are: <a href="http://localhost:8080/show"><%= count %></a> </h2> 
+    <a href="http://localhost:8080/add">Add User</a>
+</body>
+</html>
